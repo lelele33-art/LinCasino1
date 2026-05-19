@@ -1,0 +1,28 @@
+currency-mode: chips
+
+chips:
+  start-balance: 100
+
+simple-game:
+  cost: 10
+  small-win: 20
+  big-win: 100
+
+slots:
+  cost: 25
+  cooldown-seconds: 3
+  two-match-reward: 40
+  three-match-reward: 120
+  jackpot-reward: 500
+
+roulette:
+  cost: 20
+  red-black-reward: 40
+  green-reward: 100
+  green-chance: 10
+
+exchange:
+  enabled: true
+  buy-price: 10
+  sell-price: 7
+  min-amount: 1

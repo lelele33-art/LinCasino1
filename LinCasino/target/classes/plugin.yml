@@ -1,0 +1,10 @@
+name: LinCasino
+version: 1.0
+main: lincasino.LinCasino
+api-version: 1.16
+author: lina
+
+commands:
+  casino:
+    description: Открыть меню казино
+    usage: /casino
