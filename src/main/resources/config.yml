@@ -1,0 +1,86 @@
+currency-mode: chips
+
+chips:
+  start-balance: 100
+
+simple-game:
+  cost: 10
+  small-win: 20
+  big-win: 100
+
+slots:
+  cost: 25
+  cooldown-seconds: 3
+  two-match-reward: 40
+  three-match-reward: 120
+  jackpot-reward: 500
+
+roulette:
+  cost: 20
+  red-black-reward: 40
+  green-reward: 100
+  green-chance: 10
+
+exchange:
+  enabled: true
+  buy-price: 10
+  sell-price: 7
+  min-amount: 1
+
+casino-area:
+  world: "world"
+  center:
+    x: 0
+    y: 64
+    z: 0
+  radius: 50
+
+bets:
+  default:
+    min: 10
+    max: 10000
+  slots:
+    min: 10
+    max: 5000
+  crash:
+    min: 25
+    max: 10000
+  roulette:
+    min: 50
+    max: 20000
+  mines:
+    min: 100
+    max: 50000
+
+  start-mine-chance: 0.20
+  chance-increase: 0.08
+
+  multiplier-per-safe: 1.28
+
+  min-safe-before-cashout: 2
+
+crash:
+  hologram-offset:
+    x: 0.5
+    y: 0.8
+    z: 0.5
+
+  block-offset:
+    x: 0
+    y: 0
+    z: 0
+slots:
+  frame1:
+    x: 0
+    y: 0
+    z: 0
+
+  frame2:
+    x: 1
+    y: 0
+    z: 0
+
+  frame3:
+    x: 2
+    y: 0
+    z: 0
